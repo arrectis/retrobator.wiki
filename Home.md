@@ -86,9 +86,10 @@ Graphics are made up of squares of pixels called 'tiles'.  Together, these tiles
 
 Using Retrobator, you can highlight, group, and label tiles that you see on the current game screen, allowing Retrobator to identify what things are on the screen during the game.
 
-These labelled tiles / tile groups have a couple of uses:
-- Allows you to mark them as 'opaque', so that custom backgrounds will not bleed through them.
-- Provides the AI assistant with knowledge of what is showing on screen when an event occurs or communication is sent.
+Uses for labelled tile (groups) include:
+- Displays labelled names on-screen (when paused.)
+- Allows you to mark tiles as 'opaque', so that custom backgrounds will not bleed through them.
+- Provides the AI assistant with knowledge of what is showing on screen when an event occurs or when communication is sent.
 
 #### Labelling Tiles ####
 - Open a game.
