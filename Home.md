@@ -8,7 +8,7 @@ To report an issue, see [Issues](https://github.com/arrectis/retrobator-home/iss
 Also see [Discussions](https://github.com/arrectis/retrobator-home/discussions).
 
 ## Downloads ##
-![](Supplemental%20Package.png)
+![](https://github.com/arrectis/retrobator-home/raw/refs/heads/main/Supplemental%20Package.png)
 
 (Check here periodically for updates.)
 
