@@ -4,16 +4,10 @@ Welcome to the retrobator wiki!
 
 This serves as the hub for Retrobator, a NES emulator available on [Steam](https://store.steampowered.com/app/3282220/Retrobator/) and [Itch.io](https://arrectis.itch.io/retrobator).
 
+To get the latest version of the AI mod, head to [Downloads](#Downloads).
+
 To report an issue, see [Issues](https://github.com/arrectis/retrobator-home/issues).
 Also see [Discussions](https://github.com/arrectis/retrobator-home/discussions).
-
-## Downloads ##
-![](https://github.com/arrectis/retrobator-home/raw/refs/heads/main/Supplemental%20Package.png)
-
-(Check here periodically for updates.)
-
-To install, download the PNG file above and open it in Retrobator.
-You can also download the mod in ZIP form [here](https://github.com/arrectis/retrobator-home/raw/refs/heads/main/Supplemental%20Package.zip).
 
 ## Features ##
 
@@ -24,6 +18,14 @@ You can also download the mod in ZIP form [here](https://github.com/arrectis/ret
 - **Audio** - Smooth and unmixed audio channel waveforms, with adjustable octaves for deeper bass.
 - **AI Integration*** - Interact with your own [AI agent](#what-is-an-ai-assistant).
 - **Other Features** - Fast-forward, rewind, slo-motion, input lag mitigation, CRT mode, save states and more.
+
+## Downloads ##
+![](https://github.com/arrectis/retrobator-home/raw/refs/heads/main/Supplemental%20Package.png)
+
+(Check here periodically for updates.)
+
+To install, download the PNG file above and open it in Retrobator.
+You can also download the mod in ZIP form [here](https://github.com/arrectis/retrobator-home/raw/refs/heads/main/Supplemental%20Package.zip).
 
 ## FAQ ##
 
