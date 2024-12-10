@@ -151,7 +151,7 @@ The general procedure is as follows:
 
 _Note: You can also import event labels that others have already created and exported. Event labels for some games have been provided in the [supplement package](#downloads)._
 
-### Importing And Exporting ###
+## Importing And Exporting ##
 
 Many things can be exported from Retrobator:
 - Custom backgrounds
@@ -162,7 +162,7 @@ An exported _package_ takes the form of a .zip file or .png file (with embedded 
 
 To import or export a package, go to the _Mods_ menu and select the appropriate tab to get started.
 
-### About Mods ###
+## About Mods ##
 Mods are simply C# code files that are compiled and cached at runtime that interact with Retrobator.
 Before enabling any mods, be sure to inspect the code and confirm that they are safe to use.
 
