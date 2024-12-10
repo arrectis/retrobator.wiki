@@ -1,8 +1,8 @@
-Welcome to the retrobator-home wiki!
-
 ![](https://github.com/arrectis/retrobator-home/raw/refs/heads/main/smallCapsule.png)
 
-This is the hub for Retrobator, a NES emulator available on [Steam](https://store.steampowered.com/app/3282220/Retrobator/) and [Itch.io](https://arrectis.itch.io/retrobator).
+Welcome to the retrobator wiki!
+
+This serves as the hub for Retrobator, a NES emulator available on [Steam](https://store.steampowered.com/app/3282220/Retrobator/) and [Itch.io](https://arrectis.itch.io/retrobator).
 
 To report an issue, see [Issues](https://github.com/arrectis/retrobator-home/issues).
 Also see [Discussions](https://github.com/arrectis/retrobator-home/discussions).
