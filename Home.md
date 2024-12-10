@@ -175,3 +175,37 @@ _Note: The mod API is evolving, and is not yet documented._
 
 To install, download the PNG file above and import from within Retrobator.
 You can also download the mod in ZIP form [here](https://github.com/arrectis/retrobator-home/raw/refs/heads/main/Supplemental%20Package.zip).
+
+Games with labelled events:
+```games with events:
+Bad Dudes
+Blade Buster
+Blaster Master
+Contra
+Crystalis
+Base Wars
+Dragon Warrior
+Duck Hunt
+Faxanadu
+Final Fantasy
+Flea!2
+Kid Icarus
+Legacy of the Wizard
+The Legend of Zelda
+Marble Madness
+Mega Man 2
+Metroid
+Mike Tyson's Punch-out
+Pinky
+Pinky Xmas
+Sam's Journey
+Startropics
+Super Mario Bros
+Super Mario Bros 2
+Super Mario Bros 3
+Tecmo Bowl
+Tetris
+Turtle Rescue
+Zanac
+Zelda II
+```
