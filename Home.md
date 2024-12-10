@@ -9,31 +9,11 @@ To get the latest version of the AI mod, head to [Downloads](#Downloads).
 To report an issue, see [Issues](https://github.com/arrectis/retrobator-home/issues).
 Also see [Discussions](https://github.com/arrectis/retrobator-home/discussions).
 
-## Features ##
-
-- **Timeline** - Use the Timeline slider to go back in time, watch again, or restart gameplay from any point.
-- **Map** - Reveal traversed areas of the game by simply zooming out or by using a wide aspect ratio.  Replays are also shown on top of the map for your entertainment.
-- **Butter Mode** - Interpolation enables smoother background and sprite movement, especially during slow-motion (re)play.
-- **Backgrounds** - Replace in-game 'sky' pixels with custom or generated* images.
-- **Audio** - Smooth and unmixed audio channel waveforms, with adjustable octaves for deeper bass.
-- **AI Integration*** - Interact with your own [AI agent](#what-is-an-ai-assistant).
-- **Other Features** - Fast-forward, rewind, slo-motion, input lag mitigation, CRT mode, save states and more.
-
-## Downloads ##
-![](https://github.com/arrectis/retrobator-home/raw/refs/heads/main/Supplemental%20Package.png)
-
-(Check here periodically for updates.)
-
-To install, download the PNG file above and open it in Retrobator.
-You can also download the mod in ZIP form [here](https://github.com/arrectis/retrobator-home/raw/refs/heads/main/Supplemental%20Package.zip).
-
-## FAQ ##
-
-### What is Retrobator? ###
+## What is Retrobator? ##
 Retrobator is a nes emulator aiming to deliver a new experience.
 I plan to achieve this by:
 - Implementing rare or novel features.
-- Integrating AI for interactivity and voice control (using push-to-talk).
+- Integrating AI for interactivity and voice control.
 - Providing a platform for the community to build upon.
 
 ### Who is behind this? ###
@@ -50,97 +30,148 @@ Retrobator requires NES games in digital file form (typically called 'ROMs'). Yo
 
 When it comes to classic NES games, I can't help you there. Personally, I've used INLRetro and RetroBlaster hardware to create digital backups of games that I physically own, which is how I source my ROMs.
 
-### What does the Timeline do? ###
-The Timeline records your gameplay as you play, and allows you to go back minutes or hours ago (adjustable) in your session, as if you are seeking around in a YouTube video.
+## Features ##
 
-Currently, the disk space needed to store timeline data averages to around 50MB/hour.
+- [Timeline](#timeline) - Use the Timeline slider to go back in time, watch again, or restart gameplay.
+- [Map](#map) - Reveal traversed areas of the game by zooming out or by using a wide aspect ratio, with sprite replay for your entertainment.
+- [Backgrounds](#backgrounds) - Replace in-game 'sky' pixels with custom and AI-generated* images.
+- [Butter Mode](#butter-mode) - Smooths-out background and sprite movement, especially during slow-motion replay.
+- [AI Assistant*](#ai-assistant) - Interact with your very own AI agent. 3rd-party AI account & credit required.
+- Smooth and unmixed audio channel waveforms, with adjustable octaves for deeper bass.
+- Fast-forward/rewind/slow-motion, input lag skip, CRT (old TV) mode, save states and more.
 
-### What are custom backgrounds? ###
-A background is essentially an image that you provide that will display behind the game screen.  
-Retrobator makes a best guess at which game pixels are 'default background pixels' on the current game frame, and allows the custom background to show through them.
+### Timeline ###
+The Timeline records your gameplay as you play, and allows you to seek backward through your gameplay as if you were navigating a YouTube video.  You may replay the action or even start over from any point in the timeline.  _Note: Once you restart from a previous point, future gameplay history is lost._
 
-While this technique works well for some games / game areas, it is very prone to error; you will often see the custom background bleed through game tiles where it should not.
-The simple solution (if a bit tedious) is to highlight the problematic game tiles (using the [tile labels](#what-are-tile-labels) menu) and flag them as 'opaque'.
+The timeline length is configurable, and currently consumes around 50MB of disk space per hour.
 
-You can also download tile labels that were created by others if they are available. See [here](#what-kinds-of-things-can-be-imported-and-exported-tofrom-retrobator) for more information.
+### Map ###
 
-### What is an AI assistant? ###
+As you play, Retrobator will attempt to stitch together a 'map' of all of the areas you've been to in the game.  Essentially, this is just a bunch of visual snapshots of old game screens that surround your current game screen.
+
+_Note: This feature is quite janky, and will soon undergo a rewrite. See the corresponding issue [here](https://github.com/arrectis/retrobator-home/issues/9)._
+
+#### Viewing The Map ####
+Using a mouse wheel or gamepad sticks, you can zoom out from your current position, and pan around in any direction.  Pressing a game button will return you to your current game on the map.
+If you are using a wide aspect ratio (configurable in the settings), you will also see bits of the map to your left or right.
+
+#### Sprite Replays ####
+The map also shows replays of recent sprite (character) activity that occurred on those sections of the map.  The frequency and duration of these replay loops is configurable in the _Map_ menu.
+
+### Backgrounds ###
+For any given game, you can insert custom background images into various sections of the game. Do this from within the _Backgrounds_ menu.
+
+When you add a background image, Retrobator will attempt to replace the game's blank background tiles (and other tiles that contain background pixels) with your image, giving the game a sort of static, high-resolution background scenery.
+
+_Note: While this technique works well for some games / game areas, it is very prone to error; you will often see the custom background bleed through game tiles where it should not.
+The simple (if tedious) solution is to highlight the problematic game tiles (using the [Tile Labels](#tile-labels) menu) and flag them as 'opaque'._
+
+_Note: You can also download tile labels that were created by others if they are available. See [here](#importing-and-exporting) for more information._
+
+#### Per-Scene Backgrounds ####
+When you add a background image, Retrobator will remember the general graphical makeup of the current game screen, and will apply the background image whenever it detects the same area of the game.  This detection threshold is adjustable.
+
+(TODO: Explain the Backgrounds menu in detail.)
+
+### Butter Mode ###
+This feature smooths out background scrolling and sprite motion between game frames.
+
+As most games operate at a fairly high frame rate (~60fps) during normal game play, this will only be noticeable on displays with a higher refresh rate.
+It is, however, very noticeable during slow-motion (hold down the slow-motion key or lightly press gamepad triggers).
+
+_Note: Improvements to this algorithm are [in the works](https://github.com/arrectis/retrobator-home/issues/11)_
+
+### Tile Labels ###
+Graphics are made up of squares of pixels called 'tiles'.  Together, these tiles form things like enemies, items, characters, scenery, etc.
+
+Using Retrobator, you can highlight, group, and label tiles that you see on the current game screen, allowing Retrobator to identify what things are on the screen during the game.
+
+These labelled tiles / tile groups have a couple of uses:
+- Allows you to mark them as 'opaque', so that custom backgrounds will not bleed through them.
+- Provides the AI assistant with knowledge of what is showing on screen when an event occurs or communication is sent.
+
+#### Labelling Tiles ####
+- Open a game.
+- While playing, find some graphics you want to label.
+- Select 'Tile Labels' in the main menu.
+- Using a mouse, highlight a thing you want to label, which may be composed of multiple tiles.
+- Right-click on the highlighted thing to create a 'tile group' for it.
+- Optionally label the tile group with the name of it (duplicate names are allowed) or set other options.
+
+### AI Assistant ###
 This is an __optional__, __experimental__ feature that is provided as a downloadable mod, and __requires OpenAI API credit to use.__
 
 Alternate AI providers may be available in the future.
 
 What you can do with the AI assistant:
-- Command your AI assistant (via voice or text) to do various things for you: Open games, load cheats, generate backgrounds, etc. 
-- Converse, banter, and have your assistant react to in-game [events](#what-are-events)*.
-- Give your AI different personalities.
+- Ask your AI assistant (via voice or text) to do various things for you: Open games, load cheats, generate backgrounds, etc. 
+- Converse, banter, and have your assistant react to in-game [events](#event-labels).
+- Give your AI a custom personality.
 
-Note: This is currently utilizing OpenAI's _Advanced Voice Mode_, which is currently in 'Preview'.  This means that:
-- This service may have a daily limit. As of this writing, it does.
-- This service may suffer from outages or changes that will cause the assistant to go down. Check this page for updates to the OpenAI mod that may address these changes.
-- The "bring your own key" (BYOK) model Retrobator uses for connecting to OpenAI may change in the future, or may even be nuked by OpenAI. If this happens, expect a transition period to a different model.
-- AI services like this are likely to get better, cheaper, and more ubiquitous in the coming months and years. 
+Note: This feature uses OpenAI's _Advanced Voice Mode_, which is currently in 'Preview'.  This means that:
+- This feature may break without notice. Check this page for updates to the OpenAI mod that may address these changes.
+- The number of verbal exchanges you can have may be limited to some amount per-day.
+- AI services like this are likely to get smarter and cheaper in the coming months and years. 
 
-### How do I use the AI Assistant? ###
-First, you must install the supplemental package found on [this page](#downloads).
+#### Enabling the AI Assistant ####
+First, you must install the latest supplemental package found in the [Downloads](#downloads) section.  
 
-Finally, you must provide an OpenAI API key to Retrobator:
+_Why isn't this feature bundled with Retrobator, you ask?  Steam requires that any 3rd-party paid services be funneled through Steams subscriptions or microtransactions systems.  As this would increase the cost of these services to you, I've opted to release this feature as an open-source mod instead._
+
+Next, you must create an OpenAI API key:
 1. Create an OpenAI API developer platform account on their site (Currently [platform.openai.com](https://platform.openai.com)). 
 2. Add some _Pay as you go_ credit. (Currently in the settings under _Billing_)
-3. In the Dashboard, create an API key, and copy it.
-4. In Retrobator, open the OpenAI window, and paste the key into the field.
+3. In the _Dashboard_, create an API key, and copy it to the clipboard.
 
-This will allow Retrobator to communicate with OpenAI on your behalf. 
-_Note: Retrobator does not store or share your OpenAI API key. However, it may include application state in its messages to the API._
+Finally, in Retrobator, open the OpenAI API menu window, and paste the key into the 'key' field.
 
-### What are events? ###
-Retrobator does not send video of your gameplay session to the AI assistant.  So, how does it know what's happening in-game? 
+From this point, you should be able to chat with the AI assistant by holding a push-to-talk button ('tab' key, or left shoulder gamepad button), or by typing into the 'Chat' field in the _AI Assistant_ menu.  The _AI Assistant_ menu has more options for configuring your AI assistant.
 
-That's where _events_ come in. Example events:
-- Game opened (built-in)
-- Player died
-- Game over
-- Finished stage
+_Note: Retrobator will include basic application state in its messages to the AI provider alongside your messages to the AI assistant._
+
+### Event Labels ###
+Retrobator does not send video of your gameplay session to the AI assistant. So one might ask: How does it know what's happening? 
+
+The answer: You must label some events. Example events:
+- 'Game opened' (predefined)
+- 'Player died'
+- 'Game over'
+- 'Finished stage'
 
 etc.
 
-__Retrobator does not recognize events by default;__ you must provide examples of each event in order to "teach" Retrobator how to identify them on a per-game basis. Alternatively, you can import pre-defined events that others have exported; some event labels for some games have been provided in the [supplement package](#downloads).
+To label an event, you must provide examples of the event to Retrobator in order to "teach" it how to identify them. This creates a labelled event.
 
-The general procedure for labelling events is as follows:
+The general procedure is as follows:
 - Load up a game.
-- Play it for a while; long enough to provide multiple examples of a specific event you want to identify.
-- Select 'Event Labels' in the main menu.
-- Mark __all__ occurrences of the event happening in the timeline.
-  This means marking a frame before and frame after the example event occured.
-- Discover the event and label it appropriately.
+- Play it for a while; long enough for multiple instances of the particular event to occur.
+- Open up the 'Event Labels' window.
+- Mark __all__ occurrences of the event happening in the timeline. This means marking a frame before and frame after each example event in the timeline.
+- Press the 'Discover Event' button to create the event. If successful, you can then label the event as you see fit.
 
-### What are tile labels? ###
-Graphics are made up of squares of pixels called 'tiles'.  Together, these tiles form things like enemies, items, characters, etc.
-Using Retrobator, you can highlight and group tiles you see in-game.
+_Note: You can also import event labels that others have already created and exported. Event labels for some games have been provided in the [supplement package](#downloads)._
 
-Thus far, tabelled tiles have a couple of uses:
-- Marking tiles as 'Opaque', so that custom backgrounds do not bleed through.
-- Providing the AI assistant knowledge of what is showing on screen when an event occurs.
+### Importing And Exporting ###
 
-The procedure for labelling tiles is fairly straightforward:
-- Open a game.
-- While playing, find some graphics you want to label.
-- Select 'Tile Labels' in the main menu.
-- Using a mouse, select and highlight the thing you want to label, including all of its tiles.
-- Right-click on the highlight to group the tiles into a 'tile group'.
-- Optionally label the tile group with the name of it (duplicate names are allowed) or set other flags.
-
-### What kinds of things can be imported and exported to/from Retrobator? ###
-- Custom backgrounds (game-specific)
-- Tile labels, event labels (game-specific)
+Many things can be exported from Retrobator:
+- Custom backgrounds
+- Tile labels and event labels
 - Mods (AI providers, etc.)
 
-A _package_ can contain any number of the above items, and can be embedded in a .png or .zip file.  See the [supplemental package](#downloads) as an example.
+An exported _package_ takes the form of a .zip file or .png file (with embedded data), and may contain any/all of the above things.  See the [supplemental package](#downloads) as an example.
 
-### How do mods work? ###
+To import or export a package, go to the _Mods_ menu and select the appropriate tab to get started.
+
+### About Mods ###
 Mods are simply C# code files that are compiled and cached at runtime that interact with Retrobator.
-The mod API is evolving, and is not yet documented.
-
 Before enabling any mods, be sure to inspect the code and confirm that they are safe to use.
 
-### I found an issue or I have a suggestion. How do I forward it to your brain? ###
-See [Issues](https://github.com/arrectis/retrobator-home/issues).
+_Note: The mod API is evolving, and is not yet documented._
+
+## Downloads ##
+(Check here periodically for updates.)
+
+![](https://github.com/arrectis/retrobator-home/raw/refs/heads/main/Supplemental%20Package.png)
+
+To install, download the PNG file above and import from within Retrobator.
+You can also download the mod in ZIP form [here](https://github.com/arrectis/retrobator-home/raw/refs/heads/main/Supplemental%20Package.zip).
