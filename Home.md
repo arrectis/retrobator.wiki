@@ -126,9 +126,11 @@ Next, you must create an OpenAI API key:
 
 Finally, in Retrobator, open the OpenAI API menu window, and paste the key into the 'key' field.
 
-From this point, you should be able to chat with the AI assistant by holding a push-to-talk button ('tab' key, or left shoulder gamepad button), or by typing into the 'Chat' field in the _AI Assistant_ menu.  The _AI Assistant_ menu has more options for configuring your AI assistant.
+From this point, you should be able to chat with the AI assistant by holding a push-to-talk button ('tab' key, or left shoulder gamepad button), or by typing into the 'Chat' field in the _AI Assistant_ menu.  The _AI Assistant_ menu has more options for configuring your AI assistant. 
 
 _Note: Retrobator will include basic application state in its messages to the AI provider alongside your messages to the AI assistant._
+
+_Note: Some models may not return voice, only text._
 
 ### Event Labels ###
 Retrobator does not send video of your gameplay session to the AI assistant. So one might ask: How does it know what's happening? 
