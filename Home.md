@@ -174,10 +174,10 @@ _Note: The mod API is evolving, and is not yet documented._
 ## Downloads ##
 (Check here periodically for updates.)
 
-![](https://github.com/arrectis/retrobator-home/raw/refs/heads/main/Supplemental%20Package.png)
+![](https://github.com/arrectis/retrobator-home/raw/refs/heads/main/Supplemental%20v1.01.png)
 
 To install, download the PNG file above and import from within Retrobator.
-You can also download the mod in ZIP form [here](https://github.com/arrectis/retrobator-home/raw/refs/heads/main/Supplemental%20Package.zip).
+You can also download the mod in ZIP form [here](https://github.com/arrectis/retrobator-home/raw/refs/heads/main/Supplemental%20v1.01.zip).
 
 Games with labelled events:
 ```games with events:
