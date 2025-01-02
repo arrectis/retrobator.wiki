@@ -49,7 +49,7 @@ The timeline length is configurable, and currently consumes around 50MB of disk 
 
 As you play, Retrobator will attempt to stitch together a 'map' of all of the areas you've been to in the game.  Essentially, this is just a bunch of visual snapshots of old game screens that surround your current game screen.
 
-_Note: This feature is quite janky, and will soon undergo a rewrite. See the corresponding issue [here](https://github.com/arrectis/retrobator-home/issues/9)._
+_Note: This feature is undergoing a rewrite. See the corresponding issue [here](https://github.com/arrectis/retrobator-home/issues/9)._
 
 #### Viewing The Map ####
 Using a mouse wheel or gamepad sticks, you can zoom out from your current position, and pan around in any direction.  Pressing a game button will return you to your current game on the map.
@@ -117,20 +117,18 @@ Note: This feature uses OpenAI's _Advanced Voice Mode_, which is currently in 'P
 #### Enabling the AI Assistant ####
 First, you must install the latest supplemental package found in the [Downloads](#downloads) section.  
 
-_Why isn't this feature bundled with Retrobator, you ask?  Steam requires that any 3rd-party paid services be funneled through Steams subscriptions or microtransactions systems.  As this would increase the cost of these services to you, I've opted to release this feature as an open-source mod instead._
+_Why isn't this feature bundled with Retrobator, you ask?  _Steam_ requires that any 3rd-party paid services be funneled through Steam's subscriptions or microtransactions systems.  As this would increase the cost of these services to you, I've opted to release this feature as an open-source mod instead._
 
 Next, you must create an OpenAI API key:
 1. Create an OpenAI API developer platform account on their site (Currently [platform.openai.com](https://platform.openai.com)). 
 2. Add some _Pay as you go_ credit. (Currently in the settings under _Billing_)
 3. In the _Dashboard_, create an API key, and copy it to the clipboard.
 
-Finally, in Retrobator, open the OpenAI API menu window, and paste the key into the 'key' field.
+Finally, in Retrobator, open the OpenAI menu, and paste the key into the 'key' field.
 
 From this point, you should be able to chat with the AI assistant by holding a push-to-talk button ('tab' key, or left shoulder gamepad button), or by typing into the 'Chat' field in the _AI Assistant_ menu.  The _AI Assistant_ menu has more options for configuring your AI assistant. 
 
 _Note: Retrobator will include basic application state in its messages to the AI provider alongside your messages to the AI assistant._
-
-_Note: Some models may not return voice, only text._
 
 ### Event Labels ###
 Retrobator does not send video of your gameplay session to the AI assistant. So one might ask: How does it know what's happening? 
@@ -163,7 +161,7 @@ Many things can be exported from Retrobator:
 
 An exported _package_ takes the form of a .zip file or .png file (with embedded data), and may contain any/all of the above things.  See the [supplemental package](#downloads) as an example.
 
-To import or export a package, go to the _Mods_ menu and select the appropriate tab to get started.
+To import or export a package, go to the _Import/Export_ menu and select the appropriate tab to get started.
 
 ## About Mods ##
 Mods are simply C# code files that are compiled and cached at runtime that interact with Retrobator.
