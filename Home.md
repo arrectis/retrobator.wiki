@@ -1,20 +1,19 @@
 ![](https://github.com/arrectis/retrobator-home/raw/refs/heads/main/smallCapsule.png)
 
-Welcome to the retrobator wiki!
-
+Welcome to the Retrobator wiki!
 This serves as the hub for Retrobator, a NES emulator available on [Steam](https://store.steampowered.com/app/3282220/Retrobator/) and [Itch.io](https://arrectis.itch.io/retrobator).
 
-To get the latest version of the AI mod, head to [Downloads](#Downloads).
+__To get the latest version of the AI mod, head to [Downloads](#Downloads).__
 
 To report an issue, see [Issues](https://github.com/arrectis/retrobator-home/issues).
 Also see [Discussions](https://github.com/arrectis/retrobator-home/discussions).
 
 ## What is Retrobator? ##
-Retrobator is a nes emulator aiming to deliver a new experience.
+Retrobator is a nes emulator aiming to deliver a new kind of emulation experience.
 I plan to achieve this by:
 - Implementing rare or novel features.
 - Integrating AI for interactivity and voice control.
-- Providing a platform for the community to build upon.
+- Providing a platform for the community to build upon (TBD).
 
 ### Who is behind this? ###
 A single highly-motivated insane man.
@@ -34,11 +33,11 @@ When it comes to classic NES games, I can't help you there. Personally, I've use
 
 - [Timeline](#timeline) - Use the Timeline slider to go back in time, watch again, or restart gameplay.
 - [Map](#map) - Reveal traversed areas of the game by zooming out or by using a wide aspect ratio, with sprite replay for your entertainment.
-- [Backgrounds](#backgrounds) - Replace in-game 'sky' pixels with custom and AI-generated* images.
-- [Butter Mode](#butter-mode) - Smooths-out background and sprite movement, especially during slow-motion replay.
+- [Backgrounds](#backgrounds) - Replace in-game 'sky' pixels with custom and AI-generated* images, or make them fully transparent and overlay your game on a video, etc.
+- [Butter Mode](#butter-mode) - Smooth background and sprite movement, especially during slow-motion replay.
 - [AI Assistant*](#ai-assistant) - Interact with your very own AI agent. 3rd-party AI account & credit required.
 - Smooth and unmixed audio channel waveforms, with adjustable octaves for deeper bass.
-- Fast-forward/rewind/slow-motion, input lag skip, CRT (old TV) mode, save states and more.
+- Fast-forward/rewind/slow-motion, input lag skip, CRT (old TV) mode, save states, and more.
 
 ### Timeline ###
 The Timeline records your gameplay as you play, and allows you to seek backward through your gameplay as if you were navigating a YouTube video.  You may replay the action or even start over from any point in the timeline.  _Note: Once you restart from a previous point, future gameplay history is lost._
@@ -48,8 +47,6 @@ The timeline length is configurable, and currently consumes around 50MB of disk 
 ### Map ###
 
 As you play, Retrobator will attempt to stitch together a 'map' of all of the areas you've been to in the game.  Essentially, this is just a bunch of visual snapshots of old game screens that surround your current game screen.
-
-_Note: This feature is undergoing a rewrite. See the corresponding issue [here](https://github.com/arrectis/retrobator-home/issues/9)._
 
 #### Viewing The Map ####
 Using a mouse wheel or gamepad sticks, you can zoom out from your current position, and pan around in any direction.  Pressing a game button will return you to your current game on the map.
@@ -61,7 +58,7 @@ The map also shows replays of recent sprite (character) activity that occurred o
 ### Backgrounds ###
 For any given game, you can insert custom background images into various sections of the game. Do this from within the _Backgrounds_ menu.
 
-When you add a background image, Retrobator will attempt to replace the game's blank background tiles (and other tiles that contain background pixels) with your image, giving the game a sort of static, high-resolution background scenery.
+When you add a background image, Retrobator will attempt to replace the game's blank background tiles/pixels with that of your own image, giving the game a high-resolution background scenery.
 
 _Note: While this technique works well for some games / game areas, it is very prone to error; you will often see the custom background bleed through game tiles where it should not.
 The simple (if tedious) solution is to highlight the problematic game tiles (using the [Tile Labels](#tile-labels) menu) and flag them as 'opaque'._
@@ -71,15 +68,11 @@ _Note: You can also download tile labels that were created by others if they are
 #### Per-Scene Backgrounds ####
 When you add a background image, Retrobator will remember the general graphical makeup of the current game screen, and will apply the background image whenever it detects the same area of the game.  This detection threshold is adjustable.
 
-(TODO: Explain the Backgrounds menu in detail.)
-
 ### Butter Mode ###
 This feature smooths out background scrolling and sprite motion between game frames.
 
 As most games operate at a fairly high frame rate (~60fps) during normal game play, this will only be noticeable on displays with a higher refresh rate.
-It is, however, very noticeable during slow-motion (hold down the slow-motion key or lightly press gamepad triggers).
-
-_Note: Improvements to this algorithm are [in the works](https://github.com/arrectis/retrobator-home/issues/11)_
+It also noticeable during slow-motion (hold down the slow-motion key or lightly press gamepad triggers) play or replay.
 
 ### Tile Labels ###
 Graphics are made up of squares of pixels called 'tiles'.  Together, these tiles form things like enemies, items, characters, scenery, etc.
@@ -112,7 +105,7 @@ What you can do with the AI assistant:
 Note: This feature uses OpenAI's _Advanced Voice Mode_, which is currently in 'Preview'.  This means that:
 - This feature may break without notice. Check this page for updates to the OpenAI mod that may address these changes.
 - The number of verbal exchanges you can have may be limited to some amount per-day.
-- AI services like this are likely to get smarter and cheaper in the coming months and years. 
+- AI services like this are likely to get smarter and cheaper in the coming months and years.  This is only the beginning.
 
 #### Enabling the AI Assistant ####
 First, you must install the latest supplemental package found in the [Downloads](#downloads) section.  
