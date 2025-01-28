@@ -13,13 +13,13 @@ Retrobator is a nes emulator aiming to deliver a new kind of emulation experienc
 I plan to achieve this by:
 - Implementing rare or novel features.
 - Integrating AI for interactivity and voice control.
-- Providing a platform for the community to build upon (TBD).
+- Providing extension points for modability.
 
 ### Who is behind this? ###
 A single highly-motivated insane man.
 
 ### What are the supported platforms? ###
-Windows is the only officially supported platform at the moment, with others tentatively planned.  If you have a particular platform in mind, let me know [here](https://github.com/arrectis/retrobator-home/issues).
+Windows is the only officially supported platform at the moment, with others tentatively planned.
 
 ### What games are supported? ###
 Although most games are compatible with Retrobator, a few notable games are not at this time.  If you want a particular game to be supported, let me know [here](https://github.com/arrectis/retrobator-home/issues).
