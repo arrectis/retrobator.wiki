@@ -15,22 +15,7 @@ I plan to achieve this by:
 - Integrating AI for interactivity and voice control.
 - Providing extension points for modability.
 
-### Who is behind this? ###
-A single highly-motivated insane man.
-
-### What are the supported platforms? ###
-Windows is the only officially supported platform at the moment, with others tentatively planned.
-
-### What games are supported? ###
-Although most games are compatible with Retrobator, a few notable games are not at this time.  If you want a particular game to be supported, let me know [here](https://github.com/arrectis/retrobator-home/issues).
-
-### Where do I find games to use with Retrobator? ###
-Retrobator requires NES games in digital file form (typically called 'ROMs'). You can find indie NES games in digital form on [Itch.io](www.itch.io). 
-
-When it comes to classic NES games, I can't help you there. Personally, I've used INLRetro and RetroBlaster hardware to create digital backups of games that I physically own, which is how I source my ROMs.
-
 ## Features ##
-
 - [Timeline](#timeline) - Use the Timeline slider to go back in time, watch again, or restart gameplay.
 - [Map](#map) - Reveal traversed areas of the game by zooming out or by using a wide aspect ratio, with sprite replay for your entertainment.
 - [Backgrounds](#backgrounds) - Replace in-game 'sky' pixels with custom and AI-generated* images, or make them fully transparent and overlay your game on a video, etc.
@@ -160,6 +145,27 @@ Mods are simply C# code files that are compiled and cached at runtime that inter
 Before enabling any mods, be sure to inspect the code and confirm that they are safe to use.
 
 _Note: The mod API is evolving, and is not yet documented._
+
+## Q&A ##
+
+### Who is behind this? ###
+A single highly-motivated insane man.
+
+### What are the supported platforms? ###
+Windows is the only officially supported platform at the moment, with others tentatively planned.
+
+### What games are supported? ###
+Although most games are compatible with Retrobator, a few notable games are not at this time.  If you want a particular game to be supported, let me know [here](https://github.com/arrectis/retrobator-home/issues).
+
+### Where do I find games to use with Retrobator? ###
+Retrobator requires NES games in digital file form (typically called 'ROMs'). You can find indie NES games in digital form on [Itch.io](www.itch.io). 
+
+When it comes to classic NES games, I can't help you there. Personally, I've used INLRetro and RetroBlaster hardware to create digital backups of games that I physically own, which is how I source my ROMs.
+
+### What's next? ###
+I've got a couple upcoming features planned, as well as a long tail of other ones I'm thinking about (demand permitting).
+
+If there is feature you'd like to see happen, drop it in [Discussions](https://github.com/arrectis/retrobator-home/discussions).
 
 ## Downloads ##
 (Check here periodically for updates.)
