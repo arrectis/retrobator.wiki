@@ -39,6 +39,8 @@ Map will also be shown in the empty border regions of the window surrounding the
 #### Sprite Replays ####
 The map also shows replays of recent sprite activity that occurred on those sections of the map.  The frequency and duration of these replay loops is configurable in the _Map_ menu.
 
+_Note: Sprite activity history does not persist across game sessions, currently._
+
 ### Backgrounds ###
 For any given game, you can insert custom background images into various sections of the game. Do this from within the _Backgrounds_ menu.
 
