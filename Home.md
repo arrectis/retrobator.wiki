@@ -34,7 +34,7 @@ The timeline size is configurable, and consumes around 50MB of disk space per ho
 As you play, Retrobator will attempt to stitch together a 'map' of all of the areas you've been to in the game.
 
 Using a mouse wheel or gamepad sticks, you can zoom out and pan around in any direction to see previous game areas.
-If you are using a wide aspect ratio (configurable in the settings), you will also see bits of the map to your left or right.
+Map will also be shown in the empty border regions of the window surrounding the game's display area.
 
 #### Sprite Replays ####
 The map also shows replays of recent sprite activity that occurred on those sections of the map.  The frequency and duration of these replay loops is configurable in the _Map_ menu.
