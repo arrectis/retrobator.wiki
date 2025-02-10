@@ -46,9 +46,6 @@ For any given game, you can insert custom background images into various section
 
 When you add a background image, Retrobator will attempt to replace the game's blank background tiles/pixels with that of your own image, giving the game a high-resolution background scenery.  Additionally, Retrobator will remember the general graphical makeup of the current game scene, using it to automatically trigger the background again in the future.
 
-_Note: You may often see the background bleed through some in-game tiles where it should not.
-One solution is to label the problematic game tiles (using the [Tile Labels](#tile-labels) menu) and check 'Disable Custom Backgrounds'._
-
 ### Butter Mode ###
 This feature smooths out background scrolling and sprite motion between game frames by interpolating game tiles between frames.
 
@@ -65,14 +62,6 @@ Using Retrobator, you can highlight, group, and label tiles that you see on the 
 - Tiles can be marked 'Force Custom Backgrounds', so that custom backgrounds will completely cover them.
 
 Tile labelling may support additional features in the future.
-
-#### Labelling Tiles ####
-- Open a game.
-- While playing, find some graphics you want to label.
-- Select 'Tile Labels' in the main menu.
-- Using a mouse, highlight a thing you want to label, which may be composed of multiple tiles.
-- Right-click on the highlighted thing to create a 'tile group' for it.
-- Optionally label the tile group with the name of the thing (duplicate names are allowed) or set other properties.
 
 ### AI Assistant ###
 This is an __optional__, __experimental__ feature that is provided as a downloadable mod, and __requires OpenAI API credit to use.__
@@ -120,12 +109,7 @@ etc.
 
 To label an event, you must provide examples of the event to Retrobator in order to "teach" it how to identify them.
 
-The general procedure is as follows:
-- Load up a game.
-- Play it for a while; long enough for multiple instances of the particular event to occur.
-- Open up the 'Event Labels' window.
-- Mark __all__ occurrences of the event that are in the current timeline.  For each occurrence, you must provide a frame number before and frame number after the occurrence.
-- Press the 'Discover Event' button to create the event. If successful, you can then label the event as you see fit.
+Further instructions and tips are available in the "Tile Lables" window at the top-left corner '?'.
 
 _Note: Event labels are also exportable. Labels for some games have been provided in the [supplement package](#downloads)._
 
