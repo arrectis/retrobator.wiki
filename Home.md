@@ -44,12 +44,10 @@ _Note: Sprite activity history does not persist across game sessions, currently.
 ### Backgrounds ###
 For any given game, you can insert custom background images into various sections of the game. Do this from within the _Backgrounds_ menu.
 
-When you add a background image, Retrobator will attempt to replace the game's blank background tiles/pixels with that of your own image, giving the game a high-resolution background scenery.
+When you add a background image, Retrobator will attempt to replace the game's blank background tiles/pixels with that of your own image, giving the game a high-resolution background scenery.  Additionally, Retrobator will remember the general graphical makeup of the current game scene, using it to automatically trigger the background again in the future.
 
-_Note: While this technique works well for some games / game areas, you will often see the image bleed through in-game tiles when it should not.
-One solution is to label the problematic game tiles (using the [Tile Labels](#tile-labels) menu) and flag them as 'opaque'. Note that labels are also exportable.
-
-Additionally, when you add a background image, Retrobator will remember the general graphical makeup of the current game screen, and will apply the background image whenever it detects the same area of the game in the future.
+_Note: You may often see the background bleed through some in-game tiles where it should not.
+One solution is to label the problematic game tiles (using the [Tile Labels](#tile-labels) menu) and check 'Disable Custom Backgrounds'._
 
 ### Butter Mode ###
 This feature smooths out background scrolling and sprite motion between game frames by interpolating game tiles between frames.
