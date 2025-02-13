@@ -6,7 +6,13 @@ This serves as the hub for Retrobator, a NES emulator available on [Steam](https
 __To get the latest version of the AI mod, head to [Downloads](#Downloads).__
 
 To report an issue, see [Issues](https://github.com/arrectis/retrobator-home/issues).
-Also see [Discussions](https://github.com/arrectis/retrobator-home/discussions).
+
+For helpful information or instructions for a specific feature, you may refer to the '?' icon on the corresponding window in Retrobator.
+
+![](https://github.com/arrectis/retrobator-home/raw/refs/heads/main/WindowCorner.png)
+
+You may also post questions [here](https://github.com/arrectis/retrobator-home/discussions).
+
 
 ## What is Retrobator? ##
 Retrobator is a nes emulator aiming to deliver a new kind of emulation experience.
